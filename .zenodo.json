@@ -1,0 +1,13 @@
+{
+« title » : « Code and numerical checks for : Stability of the Refined Lebesgue Decomposition under Weak and Wasserstein Convergence »,
+« upload_type » : « software »,
+« description » : « Code and derived data reproducing the numerical application to the London Atmospheric Emissions Inventory 2022 (audit de masse, mesure source, lié Zador, construction basée sur la grille, sensibilité, agrégation et figure). » Données issues de LAEI 2022 (Greater London Authority et Transport for London) sous la licence Open Government v3.0 ; code sous licence MIT. »,
+« licence » : « MIT »,
+« creators » : [
+{"name » : « Bwo’nyahre Baïdi, Barthélemy », « affiliation » : « Université de Ngaoundéré, Cameroun"},
+{"name » : « Kouakep Tchaptchie, Yves », « affiliation » : « Université de Ngaoundéré, Cameroun"},
+{"name » : « Houpa Danga, Danga Eric », « affiliation » : « Université de Ngaoundéré, Cameroun"}
+],
+« mots-clés » : [« décomposition de Lebesgue », « distance de Wasserstein », « quantification », « théorème de Zador », « LAEI », « reproductibilité »],
+« access_right » : « ouvert »
+}
