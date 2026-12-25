@@ -2,18 +2,17 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the paper and this archive."
 title: "Code and numerical checks for: Stability of the Refined Lebesgue Decomposition under Weak and Wasserstein Convergence"
 type: software
-version: "1.0.0"
-date-released: "2026-12-24"
+version: "1.0.1"
+date-released: "2026-12-25"
 license: MIT
 repository-code: "https://github.com/bwonyahre/laei-lebesgue-stability"
-# doi: "10.5281/zenodo.XXXXXXX"   # fill in after the first Zenodo release
 authors:
   - family-names: "Bwo'nyahre Baïdi"
     given-names: "Barthélemy"
     affiliation: "Université de Ngaoundéré, Cameroon"
   - family-names: "Kouakep Tchaptchie"
-    given-names: "Yves"
+    given-names: "Yannick"
     affiliation: "Université de Ngaoundéré, Cameroon"
   - family-names: "Houpa Danga"
-    given-names: "Danga Eric"
+    given-names: "Duplex Elvis"
     affiliation: "Université de Ngaoundéré, Cameroon"
