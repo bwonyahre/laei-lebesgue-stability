@@ -6,6 +6,7 @@ version: "1.0.1"
 date-released: "2026-12-25"
 license: MIT
 repository-code: "https://github.com/bwonyahre/laei-lebesgue-stability"
+doi: "10.5281/zenodo.25617817"
 authors:
   - family-names: "Bwo'nyahre Baïdi"
     given-names: "Barthélemy"
